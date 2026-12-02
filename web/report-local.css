@@ -1,0 +1,8 @@
+/* Local integration of GPL/Apache phi-plugin templates; no remote resources. */
+body { font-family: "PHI", "Microsoft YaHei", "Yu Gothic", sans-serif; }
+.local-note { color: #e7f8ff; text-align: center; font: 15px "Microsoft YaHei", sans-serif; padding: 12px 30px; }
+.tag-insufficient-message { line-height: 1.8; flex-direction: column; align-items: flex-start; gap: 14px; }
+.tag-insufficient-message p { max-width: 92%; }
+.playerId p { font-size: 26px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.local-note { line-height: 1.8; margin-bottom: 24px; }
+.songname .phi-fit-line { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; display: block; }

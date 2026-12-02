@@ -1,0 +1,6 @@
+.report-viewport{width:100%;overflow:hidden;position:relative;background:#10212c;min-height:160px}
+#report-frame{display:block;border:0;width:1200px;height:2300px;transform-origin:top left}
+#info-content dd{overflow-wrap:anywhere;white-space:pre-wrap}
+#history-chart svg{display:block;width:100%;min-height:120px}
+.sidebar{overflow-y:auto}.brand{margin-bottom:28px}.nav{min-height:40px;padding-top:8px;padding-bottom:8px}.side-bottom{padding-top:24px}
+@media(max-width:800px){.sidebar{overflow:visible}.side-bottom{padding-top:0}.nav{min-height:44px}.report-viewport{min-height:100px}}

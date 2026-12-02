@@ -1,0 +1,7 @@
+{
+  "name": "phi-local-report-templates",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Report compiler is vendored without npm runtime dependencies",
+  "dependencies": {}
+}
